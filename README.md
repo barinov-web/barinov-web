@@ -15,6 +15,7 @@ and test it with real scenarios before shipping.
 | Project | Business problem | Type |
 |---|---|---|
 | [sales-call-coach](https://github.com/barinov-web/sales-call-coach) · [demo](https://barinov-web.github.io/sales-call-coach/) | An insurance sales team gets every call scored against its script and legal must-says, with coaching cards and practice with an AI customer | Demo scenario |
+| [company-knowledge-assistant](https://github.com/barinov-web/company-knowledge-assistant) · [demo](https://barinov-web.github.io/company-knowledge-assistant/) | Employees of a manufacturer ask about leave, pay rules, safety and IT in Polish, Ukrainian or English and get answers with a quote from the company's documents; personal cases go to HR | Demo scenario |
 
 Demo scenarios use fictional companies and synthetic data. Quality numbers in them are
 measured on a test set described in each project.
