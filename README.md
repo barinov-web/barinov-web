@@ -1,0 +1,35 @@
+# Dmytro Barinov
+
+**AI Implementation & Automation** · Wrocław, Poland · open to remote
+
+I turn business processes into AI agents and automations that a team actually uses.
+From 2022 to November 2026 I ran my own web and AI automation agency: 100+ clients,
+average deal $3,000, sales and project management on my side.
+
+**How I build.** I work with AI coding agents (Claude Code, Codex). The agents write part
+of the code from my specs; I design the logic and the rules, review and correct the code,
+and test it with real scenarios before shipping.
+
+## Selected work
+
+| Project | Business problem | Type |
+|---|---|---|
+| [sales-call-coach](https://github.com/barinov-web/sales-call-coach) · [demo](https://barinov-web.github.io/sales-call-coach/) | An insurance sales team gets every call scored against its script and legal must-says, with coaching cards and practice with an AI customer | Demo scenario |
+
+Demo scenarios use fictional companies and synthetic data. Quality numbers in them are
+measured on a test set described in each project.
+
+## How I work
+
+- **Pilot, numbers, decision.** Start small, measure, then scale or stop.
+- **Human in the loop.** Agents draft; people approve money, messages to customers and consent.
+- **Measured quality.** Each project has a test set and a score, not just a demo.
+
+## Tools
+
+Claude Code · Codex · ElevenLabs · HubSpot · WhatsApp Cloud API ·
+Cloudflare Workers / D1 / Pages · Webflow · Figma
+
+**Languages:** English B2 · Polish C1 · Ukrainian C2 · Russian C2
+
+**Contact:** [LinkedIn](https://www.linkedin.com/in/dmytro-barinov-headpills) · barinov.web@gmail.com
