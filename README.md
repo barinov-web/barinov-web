@@ -16,6 +16,7 @@ and test it with real scenarios before shipping.
 |---|---|---|
 | [sales-call-coach](https://github.com/barinov-web/sales-call-coach) · [demo](https://barinov-web.github.io/sales-call-coach/) | An insurance sales team gets every call scored against its script and legal must-says, with coaching cards and practice with an AI customer | Demo scenario |
 | [company-knowledge-assistant](https://github.com/barinov-web/company-knowledge-assistant) · [demo](https://barinov-web.github.io/company-knowledge-assistant/) | Employees of a manufacturer ask about leave, pay rules, safety and IT in Polish, Ukrainian or English and get answers with a quote from the company's documents; personal cases go to HR | Demo scenario |
+| [account-health-radar](https://github.com/barinov-web/account-health-radar) · [demo](https://barinov-web.github.io/account-health-radar/) | A Customer Success team at a B2B SaaS company sees which clients are likely to leave and why, weeks before they give notice, with a pre-call brief and a suggested playbook for each warning | Demo scenario |
 
 Demo scenarios use fictional companies and synthetic data. Quality numbers in them are
 measured on a test set described in each project.
