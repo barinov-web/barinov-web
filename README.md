@@ -2,6 +2,8 @@
 
 **AI Implementation & Automation** · Wrocław, Poland · open to remote
 
+*Po polsku:* wdrażam agentów AI i automatyzacje, z których zespół naprawdę korzysta. Mieszkam we Wrocławiu i mówię po polsku (C1). Chętnie porozmawiam o pracy przy wdrożeniach AI i automatyzacji procesów.
+
 I turn business processes into AI agents and automations that a team actually uses.
 From 2022 to November 2026 I ran my own web and AI automation agency: 100+ clients,
 average deal $3,000, sales and project management on my side.
